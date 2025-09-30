@@ -1,5 +1,7 @@
 # Tortunix
 
+![Tortunix logo](https://github.com/Ad2rien5/Tortunix/blob/main/ressources/tortunix_icon.png)
+
 ## Description 
 
 **Tortunix** is a low-level programming langage, who can be compile to a assembly code throught this compiler. This compiler will be created without using compiler specific library.  
