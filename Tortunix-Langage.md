@@ -30,7 +30,7 @@ In the table below, function are order by the alphabetic order. In the code exam
 | *move /x /y* | *int* | Copy the value stored in *x* to *y* |  
 | *send /x* | *int or string* | Return the value of *x* without terminate the execution |  
 | *sub /x /y* | *int* | Substraction of *x* by *y*, the result is save in the first variable |  
-| *str* | *string* | *string* variable declaration |  
+| *str* | *Null* | *string* variable declaration |  
 | *storei /x {val}*  | *int* | Set a variable of type *int* |  
 | *stores /x "{val}"* | *string* | Set a variable of type *string* |  
 | *# {commentaire}* | *both* | Comment indicator. Comment are skip by the compilor. | 
