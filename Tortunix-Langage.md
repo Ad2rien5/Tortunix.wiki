@@ -27,7 +27,7 @@ In the table below, function are order by the alphabetic order. In the code exam
 | *jump /x* | *int* | The execution go to the line stored in *x* |  
 | *jumpeq /x /y* | *int* | Skip the next instruction if *x* and *y* are equals |  
 | *jumpne /x /y* | *int* | Skip the next instruction if *x* and *y* are not equals |  
-| *move /x /y* | *both int or both string* | Copy the value stored in *x* to *y* |  
+| *move /x /y* | *int* | Copy the value stored in *x* to *y* |  
 | *send /x* | *int or string* | Return the value of *x* without terminate the execution |  
 | *sub /x /y* | *int* | Substraction of *x* by *y*, the result is save in the first variable |  
 | *str* | *string* | *string* variable declaration |  
