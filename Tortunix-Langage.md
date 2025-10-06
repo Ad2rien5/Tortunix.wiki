@@ -22,18 +22,18 @@ In the table below, function are order by the alphabetic order. In the code exam
 | Code | Type | Explication |  
 | :-- | :-: | :-- |  
 | *add /x /y* | *int* | Addition of *x* and *y*, the result is save in the first variable |  
-| *call {type}* | *int or string* | Ask a value to the user. The result is stored in *&* if the type is *int* else in *$* |  
+| *call {type}* | *int* or *string* | Ask a value to the user. The result is stored in *&* if the type is *int* else in *$* |  
 | *int* | *Null* | *int* variable declaration |  
 | *jump /x* | *int* | The execution go to the line stored in *x* |  
 | *jumpeq /x /y* | *int* | Skip the next instruction if *x* and *y* are equals |  
 | *jumpne /x /y* | *int* | Skip the next instruction if *x* and *y* are not equals |  
 | *move /x /y* | *int* | Copy the value stored in *x* to *y* |  
-| *send /x* | *int or string* | Return the value of *x* without terminate the execution |  
-| *sub /x /y* | *int* | Substraction of *x* by *y*, the result is save in the first variable |  
+| *send /x* | *int* | Return the value of *x* without terminate the execution |  
+| *sub /x /y* | *int* | Subtraction of *x* by *y*, the result is save in the first variable |  
 | *str* | *Null* | *string* variable declaration |  
 | *storei /x {val}*  | *int* | Set a variable of type *int* |  
 | *stores /x "{val}"* | *string* | Set a variable of type *string* |  
-| *# {commentaire}* | *both* | Comment indicator. Comment are skip by the compilor. | 
+| *# {commentaire}* | *Any* | Comment indicator. Comment are skip by the compilor. | 
 
 ## Global values
 The list below show all global variables. Those variable exist in every *.totu* file and have precise utility. They are named differently, can only be modified by some specific function and they also have a default value.  
