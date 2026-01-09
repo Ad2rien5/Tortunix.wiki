@@ -1,6 +1,6 @@
 # Tortunix
 
-![Tortunix logo](https://github.com/Ad2rien5/Tortunix/blob/main/ressources/tortunix_icon.png)
+![Tortunix logo](https://github.com/Ad2rien5/Tortunix/blob/main/ressources/tortunix_black.ico)
 
 ## Description 
 
