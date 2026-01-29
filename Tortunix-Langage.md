@@ -19,7 +19,7 @@ In the table below, function are order by the alphabetic order. In the code exam
  - *x* and *y* is a number of line where a variable is initiated  .
  - *{val}* is a value. It could be a number or a text, given the context.  
 
-| Code | Parameter | Explication |  
+| Code | Parameter | Explanation |  
 | :-- | :-: | :-- |  
 | *add /x /y* | *int Address* | Addition of *x* and *y*, the result is save in the first variable |  
 | *call {type}* | *int* or *string* | Ask a value to the user. The result is stored in *&* if the type is *int* else in *$* |  
