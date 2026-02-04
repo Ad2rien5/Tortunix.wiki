@@ -43,7 +43,6 @@ On parle de type d'une instruction pour décrire le rôle de l'instruction. Ces 
 > Il est à noter que les commentaires sont remplacer par de simple retour à la ligne.  
 
 ### Type de paramètre
-int; str; posint; posstr; pos; type; null; both *(int||str)*; 
 
 Les types de paramètre permettent au parser de savoir quel élément ils sont censé avoir pour chaque ligne. Il y a 8 types de paramètre : 
  - **integer :** pour une valeur d'un entier;  
@@ -56,6 +55,7 @@ Les types de paramètre permettent au parser de savoir quel élément ils sont c
  - **bothpos :** quand on attend soit un **strpos**, soit un **intpos** (fonction `send`).  
 
 ### L'envoie au Parser
+
 pip + binaire  
 colonne 1 -> 8 char max  
 colonne 2 -> 6 char max   
@@ -67,6 +67,10 @@ colonne 6 -> 30 char max
 ## Technologie
 
 Pk OCaml ?
+ - Efficace pour le pattern matching
+ - très bien optimisé
+ - ramasse-miette efficace
+ - (j'en profite pour utiliser plusieurs langages différents afin de m'entraîner à m'adapter à des environnements particuliers)
 
 # Parser
 
