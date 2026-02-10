@@ -66,6 +66,8 @@ colonne 6 -> 30 char max
 
 ## Technologie
 
+Le langage utilisé pour cette partie est 
+
 Pk OCaml ?
  - Efficace pour le pattern matching
  - très bien optimisé
@@ -75,3 +77,5 @@ Pk OCaml ?
 # Parser
 
 *Le parser a pour objectif de*
+
+# Communication entre le lexer et le parser
