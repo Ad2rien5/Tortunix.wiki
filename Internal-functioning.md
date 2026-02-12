@@ -66,13 +66,11 @@ colonne 6 -> 30 char max
 
 ## Technologie
 
-Le langage utilisé pour cette partie est 
-
-Pk OCaml ?
- - Efficace pour le pattern matching
- - très bien optimisé
- - ramasse-miette efficace
- - (j'en profite pour utiliser plusieurs langages différents afin de m'entraîner à m'adapter à des environnements particuliers)
+Le langage utilisé pour cette partie est le OCaml. Les raisons derrière ce choix sont : 
+ - **Système de types puissant et sûr :** OCaml détecte beaucoup d’erreurs à la compilation, ce qui fiabilise l’implémentation du lexer.
+ - **Performance élevée :** langage compilé avec une exécution rapide, adapté au traitement intensif de texte.
+ - **Pattern matching expressif :** simplifie l’écriture claire et concise des règles de reconnaissance.
+ - **Écosystème orienté compilation :** OCaml est largement utilisé pour les compilateurs.
 
 # Parser
 
