@@ -21,20 +21,21 @@ In the table below, function are order by the alphabetic order. In the code exam
 
 | Code | Parameter | Explanation |  
 | :-- | :-: | :-- |  
-| *add /x /y* | *int Address* | Addition of *x* and *y*, the result is save in the first variable |  
-| *call {type}* | *int* or *string* | Ask a value to the user. The result is stored in *&* if the type is *int* else in *$* |  
-| *int* | *Null* | *int* variable declaration |  
-| *jump /x* | *int Address* | The execution go to the line stored in *x* |  
-| *jumpeq /x /y* | *int Address* | Skip the next instruction if *x* and *y* are equals |  
-| *jumpne /x /y* | *int Address* | Skip the next instruction if *x* and *y* are not equals |  
-| *movei /x /y* | both *int Address* | Copy the integer value stored in *x* to *y* |  
-| *moves /x /y* | both *string Address* | Copy the string value stored in *x* to *y* |  
-| *send /x* | *int* or *string Address* | Return the value of *x* without terminate the execution |  
-| *sub /x /y* | *int Address* | Subtraction of *x* by *y*, the result is save in the first variable |  
-| *str* | *Null* | *string* variable declaration |  
-| *storei /x {val}*  | *int Address* | Set a variable of type *int* |  
-| *stores /x "{val}"* | *string Address* | Set a variable of type *string* |  
-| *# {commentaire}* | *Any* | Comment indicator. Comment are skip by the compilor. | 
+| `add /x /y` | *int Address* | Addition of *x* and *y*, the result is save in the first variable |  
+| `call {type}` | *int* or *string* | Ask a value to the user. The result is stored in *&* if the type is *int* else in *$* |  
+| `int` | *Null* | *int* variable declaration |  
+| `jump /x` | *int Address* | The execution go to the line stored in *x* |  
+| `jumpeq /x /y` | *int Address* | Skip the next instruction if *x* and *y* are equals |  
+| `jumpne /x /y` | *int Address* | Skip the next instruction if *x* and *y* are not equals |  
+| `land` | *Null* | Landing point of a jump operation |  
+| `movei /x /y` | both *int Address* | Copy the integer value stored in *x* to *y* |  
+| `moves /x /y` | both *string Address* | Copy the string value stored in *x* to *y* |  
+| `send /x` | *int* or *string Address* | Return the value of *x* without terminate the execution |  
+| `sub /x /y` | *int Address* | Subtraction of *x* by *y*, the result is save in the first variable |  
+| `str` | *Null* | *string* variable declaration |  
+| `storei /x {val}`  | *int Address* | Set a variable of type *int* |  
+| `stores /x "{val}"` | *string Address* | Set a variable of type *string* |  
+| `# {commentaire}` | *Any* | Comment indicator. Comment are skip by the compilor. | 
 
 ## Global values
 The list below show all global variables. Those variable exist in every *.totu* file and have precise utility. They are named differently, can only be modified by some specific function and they also have a default value.  
